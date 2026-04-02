@@ -1,0 +1,1130 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>推理小說寫作課表｜30本精緻版</title>
+<style>
+:root {
+  --bg: #f5f1e8;
+  --bg2: #faf8f3;
+  --paper: rgba(255,255,255,0.82);
+  --paper-strong: rgba(255,255,255,0.92);
+  --ink: #1f1c19;
+  --muted: #6f685f;
+  --line: rgba(90,74,55,0.16);
+  --accent: #6a4c93;
+  --accent-2: #355c7d;
+  --gold: #b48b3c;
+  --shadow: 0 16px 40px rgba(53,37,20,0.08);
+  --radius: 22px;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(106,76,147,0.10), transparent 30%),
+    radial-gradient(circle at top right, rgba(180,139,60,0.08), transparent 28%),
+    linear-gradient(180deg, var(--bg) 0%, var(--bg2) 100%);
+  line-height: 1.75;
+}
+.wrap {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 28px 18px 72px;
+}
+.hero {
+  position: relative;
+  overflow: hidden;
+  padding: 36px 34px 28px;
+  border: 1px solid var(--line);
+  border-radius: 30px;
+  background: linear-gradient(135deg, rgba(255,255,255,0.92), rgba(255,252,246,0.86));
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(8px);
+}
+.hero:before {
+  content: "";
+  position: absolute;
+  inset: -20% auto auto -10%;
+  width: 320px; height: 320px;
+  background: radial-gradient(circle, rgba(106,76,147,0.14), transparent 65%);
+  pointer-events: none;
+}
+.hero:after {
+  content: "";
+  position: absolute;
+  inset: auto -8% -16% auto;
+  width: 280px; height: 280px;
+  background: radial-gradient(circle, rgba(180,139,60,0.14), transparent 65%);
+  pointer-events: none;
+}
+.eyebrow {
+  font-size: 13px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  font-weight: 800;
+}
+h1 {
+  margin: 10px 0 10px;
+  font-size: 38px;
+  line-height: 1.15;
+}
+.lead {
+  max-width: 900px;
+  margin: 0;
+  color: var(--muted);
+  font-size: 16px;
+}
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 20px;
+}
+.chip {
+  border: 1px solid rgba(106,76,147,0.14);
+  background: rgba(106,76,147,0.08);
+  color: var(--accent);
+  padding: 8px 12px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 700;
+}
+.topnav {
+  position: sticky;
+  top: 10px;
+  z-index: 20;
+  margin: 18px 0 0;
+  padding: 10px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: rgba(255,255,255,0.72);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.05);
+}
+.topnav a {
+  display: inline-block;
+  margin: 6px 8px;
+  padding: 8px 12px;
+  border-radius: 999px;
+  text-decoration: none;
+  color: #3b352f;
+  background: rgba(245,241,232,0.9);
+  font-size: 14px;
+  font-weight: 700;
+}
+.section {
+  margin-top: 22px;
+  padding: 24px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--paper);
+  backdrop-filter: blur(8px);
+  box-shadow: var(--shadow);
+}
+.section h2 {
+  margin: 0 0 10px;
+  font-size: 24px;
+}
+.section p {
+  margin: 0;
+  color: var(--muted);
+}
+.summary-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 18px;
+}
+.box {
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--paper-strong);
+}
+.box h3 {
+  margin: 0 0 10px;
+  font-size: 18px;
+}
+.box ul {
+  margin: 8px 0 0 18px;
+  padding: 0;
+}
+.box li {
+  margin: 4px 0;
+}
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0,1fr));
+  gap: 14px;
+  margin-top: 16px;
+}
+.mini-card {
+  padding: 16px;
+  border-radius: 18px;
+  border: 1px solid var(--line);
+  background: linear-gradient(180deg, rgba(255,255,255,0.96), rgba(250,247,241,0.96));
+  box-shadow: 0 10px 24px rgba(0,0,0,0.04);
+}
+.mini-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.mini-week {
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--accent-2);
+}
+.mini-card h3 {
+  margin: 12px 0 4px;
+  font-size: 18px;
+  line-height: 1.35;
+}
+.mini-author {
+  margin: 0 0 8px;
+  color: var(--muted);
+  font-size: 13px;
+}
+.mini-goal {
+  margin: 0;
+  color: #3e372f;
+  font-size: 14px;
+}
+.table-shell {
+  overflow: auto;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  margin-top: 16px;
+  background: white;
+}
+table {
+  width: 100%;
+  min-width: 1280px;
+  border-collapse: collapse;
+}
+thead th {
+  position: sticky;
+  top: 0;
+  z-index: 3;
+  background: linear-gradient(180deg, #f7f1e7, #f4eee4);
+  color: #453d35;
+  padding: 14px 12px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  font-size: 13px;
+  letter-spacing: 0.02em;
+}
+tbody td {
+  padding: 14px 12px;
+  border-top: 1px solid #ece4d7;
+  vertical-align: top;
+  font-size: 14px;
+}
+tbody tr:nth-child(even) {
+  background: #fffdf8;
+}
+tbody tr:hover {
+  background: #fff8ea;
+}
+.week {
+  white-space: nowrap;
+  font-weight: 800;
+  color: var(--accent-2);
+}
+.booktitle {
+  font-size: 15px;
+  font-weight: 800;
+}
+.author {
+  margin-top: 3px;
+  color: var(--muted);
+  font-size: 13px;
+}
+.pill {
+  display: inline-block;
+  margin: 2px 6px 2px 0;
+  padding: 4px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+.region { background: #efe6d2; color: #5e4812; }
+.type { background: #e6edf8; color: #284d7a; }
+.era { background: #e7f3e8; color: #2d6a34; }
+.note-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 14px;
+}
+.note-card {
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--paper-strong);
+}
+.note-card h4 {
+  margin: 0 0 8px;
+  font-size: 16px;
+}
+.footer {
+  margin-top: 22px;
+  padding: 18px 22px;
+  border-radius: 18px;
+  color: var(--muted);
+  border: 1px dashed rgba(106,76,147,0.22);
+  background: rgba(255,255,255,0.58);
+}
+@media print {
+  body { background: #fff; }
+  .topnav { display: none; }
+  .hero, .section, .box, .mini-card, .note-card {
+    box-shadow: none !important;
+    background: #fff !important;
+    backdrop-filter: none !important;
+  }
+}
+@media (max-width: 1100px) {
+  .summary-grid { grid-template-columns: 1fr; }
+  .card-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .note-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
+}
+@media (max-width: 700px) {
+  .wrap { padding: 18px 12px 48px; }
+  .hero { padding: 24px 18px; }
+  h1 { font-size: 28px; }
+  .card-grid, .note-grid { grid-template-columns: 1fr; }
+  .section { padding: 18px; }
+}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero" id="top">
+      <div class="eyebrow">Mystery Writing Syllabus</div>
+      <h1>推理小說寫作課表<br>30 本精緻版</h1>
+      <p class="lead">這版把原本的表格課表打磨成更像一本小型學習手冊。你可以把它當成閱讀地圖、寫作訓練表、也可以直接列印出來慢慢做筆記。骨架、人物、氣氛、社會重力，像四條暗河，一路在頁面底下互相碰撞。</p>
+      <div class="chips">
+        <span class="chip">歐美 12</span>
+        <span class="chip">日本 12</span>
+        <span class="chip">華文 6</span>
+        <span class="chip">本格 10</span>
+        <span class="chip">新本格 10</span>
+        <span class="chip">社會派 10</span>
+        <span class="chip">經典 10</span>
+        <span class="chip">較新 20</span>
+      </div>
+    </section>
+
+    <nav class="topnav">
+      <a href="#overview">總覽</a>
+      <a href="#preview">前 8 週預覽</a>
+      <a href="#table">完整課表</a>
+      <a href="#notes">筆記模板</a>
+      <a href="#howto">使用建議</a>
+      <a href="#top">回到頂部</a>
+    </nav>
+
+    <section class="section" id="overview">
+      <h2>總覽</h2>
+      <div class="summary-grid">
+        <div class="box">
+          <h3>這份課表怎麼走</h3>
+          <ul>
+            <li>前段先補本格骨架，學密室、線索、公平性與核心詭計。</li>
+            <li>中段進入新本格，練空間、後設、冷感敘事與高概念規則。</li>
+            <li>後段轉向社會派，讓案件長出人物重量、制度壓力與時代感。</li>
+            <li>華文部分放在後段，不是降級，而是讓你帶著前面學到的工具再看語感與本土化處理。</li>
+          </ul>
+        </div>
+        <div class="box">
+          <h3>特別適合你的能力線</h3>
+          <ul>
+            <li><strong>布局／詭計：</strong>第 1、2、15、16、17 週</li>
+            <li><strong>敘事控制：</strong>第 5、7、8、18、28 週</li>
+            <li><strong>人物塑造：</strong>第 9、10、22、23、29 週</li>
+            <li><strong>怪奇氛圍：</strong>第 13、14、17、26 週</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="preview">
+      <h2>前 8 週預覽</h2>
+      <p>先給你一排卡片，像把前幾週的案件證物攤在桌上。這一段最適合拿來熱身。</p>
+      <div class="card-grid">
+        
+    <article class="mini-card">
+      <div class="mini-top">
+        <span class="mini-week">第1週</span>
+        <span class="pill region">歐美</span>
+      </div>
+      <h3>《黃色房間之謎》</h3>
+      <p class="mini-author">卡斯頓．勒胡</p>
+      <p class="mini-goal">理解不可能犯罪的基本搭建方式，建立密室謎面的骨架感。</p>
+    </article>
+    
+
+    <article class="mini-card">
+      <div class="mini-top">
+        <span class="mini-week">第2週</span>
+        <span class="pill region">歐美</span>
+      </div>
+      <h3>《毒巧克力命案》</h3>
+      <p class="mini-author">安東尼．柏克萊</p>
+      <p class="mini-goal">學會控制錯誤解答，而不只是製造唯一真相。</p>
+    </article>
+    
+
+    <article class="mini-card">
+      <div class="mini-top">
+        <span class="mini-week">第3週</span>
+        <span class="pill region">歐美</span>
+      </div>
+      <h3>《主教殺人事件》</h3>
+      <p class="mini-author">S.S. 范達因</p>
+      <p class="mini-goal">理解古典推理如何陳列線索，做到相對公平又不顯笨拙。</p>
+    </article>
+    
+
+    <article class="mini-card">
+      <div class="mini-top">
+        <span class="mini-week">第4週</span>
+        <span class="pill region">歐美</span>
+      </div>
+      <h3>《時間的女兒》</h3>
+      <p class="mini-author">約瑟芬．鐵伊</p>
+      <p class="mini-goal">理解推理不一定要靠現場奔波，也能靠資料重組與視角懷疑成立。</p>
+    </article>
+    
+
+    <article class="mini-card">
+      <div class="mini-top">
+        <span class="mini-week">第5週</span>
+        <span class="pill region">歐美</span>
+      </div>
+      <h3>《喜鵲謀殺案》</h3>
+      <p class="mini-author">安東尼．赫洛維茲</p>
+      <p class="mini-goal">學會處理書中書與雙層文本的結構設計。</p>
+    </article>
+    
+
+    <article class="mini-card">
+      <div class="mini-top">
+        <span class="mini-week">第6週</span>
+        <span class="pill region">歐美</span>
+      </div>
+      <h3>《月光花謀殺案》</h3>
+      <p class="mini-author">安東尼．赫洛維茲</p>
+      <p class="mini-goal">理解續作如何延伸前作機制，又不只是重複一次。</p>
+    </article>
+    
+
+    <article class="mini-card">
+      <div class="mini-top">
+        <span class="mini-week">第7週</span>
+        <span class="pill region">歐美</span>
+      </div>
+      <h3>《艾芙琳・哈德卡索的七次死亡》</h3>
+      <p class="mini-author">史都華．特頓</p>
+      <p class="mini-goal">掌握高概念規則系統如何與解謎互相服務。</p>
+    </article>
+    
+
+    <article class="mini-card">
+      <div class="mini-top">
+        <span class="mini-week">第8週</span>
+        <span class="pill region">歐美</span>
+      </div>
+      <h3>《沉默的病人》</h3>
+      <p class="mini-author">亞歷克斯．麥可里迪斯</p>
+      <p class="mini-goal">理解心理懸疑外殼下，結構翻轉如何提前埋伏。</p>
+    </article>
+    
+      </div>
+    </section>
+
+    <section class="section" id="table">
+      <h2>30 週完整課表</h2>
+      <p>欄位保留你要的清楚度，同時把視覺層次拉開。適合邊看邊做筆記，也適合之後再拿去做 Notion 或印出來。</p>
+      <div class="table-shell">
+        <table>
+          <thead>
+            <tr>
+              <th style="width:90px">週次</th>
+              <th style="width:220px">閱讀作品</th>
+              <th style="width:150px">類型標籤</th>
+              <th style="width:250px">本週學習目標</th>
+              <th style="width:290px">觀察重點</th>
+              <th style="width:290px">寫作練習</th>
+              <th style="width:220px">為什麼值得讀</th>
+            </tr>
+          </thead>
+          <tbody>
+            
+        <tr>
+          <td class="week">第1週</td>
+          <td class="bookcell">
+            <div class="booktitle">《黃色房間之謎》</div>
+            <div class="author">卡斯頓．勒胡</div>
+          </td>
+          <td>
+            <span class="pill region">歐美</span>
+            <span class="pill type">本格</span>
+            <span class="pill era">經典</span>
+          </td>
+          <td>理解不可能犯罪的基本搭建方式，建立密室謎面的骨架感。</td>
+          <td>謎面如何成立、現場條件是否清楚、異常點如何被突出。</td>
+          <td>寫一則 300 至 500 字的密室案件摘要，只寫現場、死者、發現經過與 3 個異常點。</td>
+          <td>密室推理的起點之一，適合鍛鍊「先把謎面立穩」的能力。</td>
+        </tr>
+
+        <tr>
+          <td class="week">第2週</td>
+          <td class="bookcell">
+            <div class="booktitle">《毒巧克力命案》</div>
+            <div class="author">安東尼．柏克萊</div>
+          </td>
+          <td>
+            <span class="pill region">歐美</span>
+            <span class="pill type">本格</span>
+            <span class="pill era">經典</span>
+          </td>
+          <td>學會控制錯誤解答，而不只是製造唯一真相。</td>
+          <td>不同推理版本為何都像真的、真解與假解距離在哪裡、哪些線索可多重解讀。</td>
+          <td>替你自己的案件設計 1 個真解與 2 個假解，並說明每個版本的成立依據。</td>
+          <td>它像一間推理實驗室，讓你看到同一案件如何被不同腦袋拆開重組。</td>
+        </tr>
+
+        <tr>
+          <td class="week">第3週</td>
+          <td class="bookcell">
+            <div class="booktitle">《主教殺人事件》</div>
+            <div class="author">S.S. 范達因</div>
+          </td>
+          <td>
+            <span class="pill region">歐美</span>
+            <span class="pill type">本格</span>
+            <span class="pill era">經典</span>
+          </td>
+          <td>理解古典推理如何陳列線索，做到相對公平又不顯笨拙。</td>
+          <td>線索首次出現位置、讀者為何看見卻沒看懂、偵探推理是否有足夠依據。</td>
+          <td>為自己的案件列出 5 條真線索與 3 條干擾線索，標明第一次出現的位置。</td>
+          <td>適合學古典本格的展示力，像把證物整齊鋪在白布上。</td>
+        </tr>
+
+        <tr>
+          <td class="week">第4週</td>
+          <td class="bookcell">
+            <div class="booktitle">《時間的女兒》</div>
+            <div class="author">約瑟芬．鐵伊</div>
+          </td>
+          <td>
+            <span class="pill region">歐美</span>
+            <span class="pill type">本格</span>
+            <span class="pill era">經典</span>
+          </td>
+          <td>理解推理不一定要靠現場奔波，也能靠資料重組與視角懷疑成立。</td>
+          <td>史料如何成為線索、偏見如何影響判斷、推理如何建立在再詮釋之上。</td>
+          <td>選一則真實歷史或社會事件，寫 500 字「重新調查摘要」，列出 3 個可疑點。</td>
+          <td>它提醒你，推理小說的引擎也可以是思辨，而不只是追逐。</td>
+        </tr>
+
+        <tr>
+          <td class="week">第5週</td>
+          <td class="bookcell">
+            <div class="booktitle">《喜鵲謀殺案》</div>
+            <div class="author">安東尼．赫洛維茲</div>
+          </td>
+          <td>
+            <span class="pill region">歐美</span>
+            <span class="pill type">新本格</span>
+            <span class="pill era">較新</span>
+          </td>
+          <td>學會處理書中書與雙層文本的結構設計。</td>
+          <td>兩層敘事如何互相映照、形式如何成為謎題的一部分、讀者信息如何被分配。</td>
+          <td>設計一個「故事中嵌另一個故事」的案件企劃，寫出兩層故事的關聯。</td>
+          <td>它很像鏡中有鏡，適合鍛鍊後設結構與類型自覺。</td>
+        </tr>
+
+        <tr>
+          <td class="week">第6週</td>
+          <td class="bookcell">
+            <div class="booktitle">《月光花謀殺案》</div>
+            <div class="author">安東尼．赫洛維茲</div>
+          </td>
+          <td>
+            <span class="pill region">歐美</span>
+            <span class="pill type">新本格</span>
+            <span class="pill era">較新</span>
+          </td>
+          <td>理解續作如何延伸前作機制，又不只是重複一次。</td>
+          <td>雙層敘事的進階運用、線索回聲、文本之間的互文關係。</td>
+          <td>把你第 5 週的雙層案件再擴寫一層，加入「另一版本的真相」線索。</td>
+          <td>適合學高階結構的續航力，像齒輪咬住另一套齒輪。</td>
+        </tr>
+
+        <tr>
+          <td class="week">第7週</td>
+          <td class="bookcell">
+            <div class="booktitle">《艾芙琳・哈德卡索的七次死亡》</div>
+            <div class="author">史都華．特頓</div>
+          </td>
+          <td>
+            <span class="pill region">歐美</span>
+            <span class="pill type">新本格</span>
+            <span class="pill era">較新</span>
+          </td>
+          <td>掌握高概念規則系統如何與解謎互相服務。</td>
+          <td>世界規則是否清楚、資訊如何分批解鎖、角色與規則是否互相牽制。</td>
+          <td>設計一個帶規則限制的推理舞台，列出 3 條世界規則與它們如何影響破案。</td>
+          <td>高概念若寫得好，不是煙火，而是另一種機關。</td>
+        </tr>
+
+        <tr>
+          <td class="week">第8週</td>
+          <td class="bookcell">
+            <div class="booktitle">《沉默的病人》</div>
+            <div class="author">亞歷克斯．麥可里迪斯</div>
+          </td>
+          <td>
+            <span class="pill region">歐美</span>
+            <span class="pill type">新本格</span>
+            <span class="pill era">較新</span>
+          </td>
+          <td>理解心理懸疑外殼下，結構翻轉如何提前埋伏。</td>
+          <td>不可靠敘事如何運作、敘事缺口在哪裡、情感共鳴如何掩護真相。</td>
+          <td>寫一段 600 字第一人稱獨白，讓讀者同情敘述者，但其中藏 2 個可疑點。</td>
+          <td>它能訓練你把真相藏進語氣，而不是只藏進情節。</td>
+        </tr>
+
+        <tr>
+          <td class="week">第9週</td>
+          <td class="bookcell">
+            <div class="booktitle">《漫長的告別》</div>
+            <div class="author">雷蒙．錢德勒</div>
+          </td>
+          <td>
+            <span class="pill region">歐美</span>
+            <span class="pill type">社會派</span>
+            <span class="pill era">經典</span>
+          </td>
+          <td>學人物、氣氛與道德疲憊感如何共同撐起案件。</td>
+          <td>角色語言的辨識度、城市氛圍如何滲進案件、調查與情感如何纏繞。</td>
+          <td>寫一段 800 字的調查場景，不靠反轉，只靠人物與氣氛撐住閱讀張力。</td>
+          <td>這本不是把謎底端上來，而是教你讓小說長出靈魂。</td>
+        </tr>
+
+        <tr>
+          <td class="week">第10週</td>
+          <td class="bookcell">
+            <div class="booktitle">《消失的愛人》</div>
+            <div class="author">吉莉安．弗琳</div>
+          </td>
+          <td>
+            <span class="pill region">歐美</span>
+            <span class="pill type">社會派</span>
+            <span class="pill era">較新</span>
+          </td>
+          <td>掌握不可靠敘事與關係博弈的寫法。</td>
+          <td>雙重視角如何互相篡改讀者判斷、婚姻如何成為犯罪場域、讀者立場如何被拖行。</td>
+          <td>寫兩篇各 400 字的對照日記，描述同一事件，但讓兩個版本都似真似假。</td>
+          <td>它像一場精緻的心理鬥毆，適合學視角操控。</td>
+        </tr>
+
+        <tr>
+          <td class="week">第11週</td>
+          <td class="bookcell">
+            <div class="booktitle">《龍紋身的女孩》</div>
+            <div class="author">史迪格．拉森</div>
+          </td>
+          <td>
+            <span class="pill region">歐美</span>
+            <span class="pill type">社會派</span>
+            <span class="pill era">較新</span>
+          </td>
+          <td>理解調查敘事如何與社會議題、強角色魅力綁在一起。</td>
+          <td>調查線怎麼不鬆散、角色魅力如何成為閱讀引擎、社會議題如何進入情節。</td>
+          <td>設計一名讓人一出場就記住的調查者，列出其技能、缺陷、禁忌與執念。</td>
+          <td>角色一旦夠強，案件就會像被磁場拖著走。</td>
+        </tr>
+
+        <tr>
+          <td class="week">第12週</td>
+          <td class="bookcell">
+            <div class="booktitle">《神祕河流》</div>
+            <div class="author">丹尼斯．勒翰</div>
+          </td>
+          <td>
+            <span class="pill region">歐美</span>
+            <span class="pill type">社會派</span>
+            <span class="pill era">較新</span>
+          </td>
+          <td>學創傷、命運與社區關係如何壓成一個悲劇案件。</td>
+          <td>童年創傷如何回流、社區結構如何塑造選擇、悲劇感如何先於真相存在。</td>
+          <td>寫一份 600 字的人物關係圖解說，描述 3 個彼此糾纏多年的人與一樁舊事。</td>
+          <td>它讓你看到，案件有時不是事件，而是多年沉積後的裂縫爆開。</td>
+        </tr>
+
+        <tr>
+          <td class="week">第13週</td>
+          <td class="bookcell">
+            <div class="booktitle">《獄門島》</div>
+            <div class="author">橫溝正史</div>
+          </td>
+          <td>
+            <span class="pill region">日本</span>
+            <span class="pill type">本格</span>
+            <span class="pill era">經典</span>
+          </td>
+          <td>學和風怪奇舞台如何承載連續殺人。</td>
+          <td>地方風俗如何成為案件語法、命案順序如何強化壓迫感、氣氛如何服務推理。</td>
+          <td>設計一個具有地方風俗或儀式背景的案件舞台，寫出 3 個文化要素。</td>
+          <td>很適合你這種吃氣氛的人，因為它證明怪奇不是裝飾。</td>
+        </tr>
+
+        <tr>
+          <td class="week">第14週</td>
+          <td class="bookcell">
+            <div class="booktitle">《八墓村》</div>
+            <div class="author">橫溝正史</div>
+          </td>
+          <td>
+            <span class="pill region">日本</span>
+            <span class="pill type">本格</span>
+            <span class="pill era">經典</span>
+          </td>
+          <td>理解家族秘密、傳說與舞台陰影怎麼一起發酵。</td>
+          <td>家族祕密如何延遲揭露、土俗感如何帶出恐怖、角色關係如何逐步黏緊。</td>
+          <td>寫一份家族設定表，至少 5 名成員，並為其中 2 人設置互相隱瞞的秘密。</td>
+          <td>很像在潮濕地窖裡點燈，適合學陰影的層次。</td>
+        </tr>
+
+        <tr>
+          <td class="week">第15週</td>
+          <td class="bookcell">
+            <div class="booktitle">《聖女的救贖》</div>
+            <div class="author">東野圭吾</div>
+          </td>
+          <td>
+            <span class="pill region">日本</span>
+            <span class="pill type">本格</span>
+            <span class="pill era">較新</span>
+          </td>
+          <td>練習用單一強力核心詭計撐起整部小說。</td>
+          <td>核心手法何時開始生效、它如何被日常表象掩護、人物與詭計有無咬合。</td>
+          <td>用一句話寫下你的案件核心句：『這是一個利用＿＿完成的案件。』</td>
+          <td>核心詭計像鋼釘，整體能不能站穩常看它。</td>
+        </tr>
+
+        <tr>
+          <td class="week">第16週</td>
+          <td class="bookcell">
+            <div class="booktitle">《密室蒐藏家》</div>
+            <div class="author">大山誠一郎</div>
+          </td>
+          <td>
+            <span class="pill region">日本</span>
+            <span class="pill type">本格</span>
+            <span class="pill era">較新</span>
+          </td>
+          <td>學短篇密室如何快速立題、精準回收。</td>
+          <td>篇幅如何壓縮、謎面與解答比例是否得當、哪一句是最關鍵的藏線索句。</td>
+          <td>寫一個 1200 至 1500 字的短篇推理梗概，限 1 個核心謎面、4 人以內出場。</td>
+          <td>像小型精密機械，特別適合練手。</td>
+        </tr>
+
+        <tr>
+          <td class="week">第17週</td>
+          <td class="bookcell">
+            <div class="booktitle">《斜屋犯罪》</div>
+            <div class="author">島田莊司</div>
+          </td>
+          <td>
+            <span class="pill region">日本</span>
+            <span class="pill type">新本格</span>
+            <span class="pill era">經典</span>
+          </td>
+          <td>學空間本身如何變成詭計的一部分。</td>
+          <td>建築如何參與犯罪、視覺誤導如何成立、奇觀感與可解性是否平衡。</td>
+          <td>畫一張犯罪舞台草圖，標出屍體位置、出入口、視覺死角與誤導點。</td>
+          <td>這本像把整棟建築做成凶器。</td>
+        </tr>
+
+        <tr>
+          <td class="week">第18週</td>
+          <td class="bookcell">
+            <div class="booktitle">《殺人方程式》</div>
+            <div class="author">綾辻行人</div>
+          </td>
+          <td>
+            <span class="pill region">日本</span>
+            <span class="pill type">新本格</span>
+            <span class="pill era">較新</span>
+          </td>
+          <td>練習冷調敘事與精準結構控制。</td>
+          <td>節奏如何被壓得冷而不死、資訊如何緩慢釋放、翻轉是否靠前置布置。</td>
+          <td>把自己的案件寫成 8 段節點，每段只允許一個資訊進展。</td>
+          <td>它像冰面下的齒輪，安靜但狠。</td>
+        </tr>
+
+        <tr>
+          <td class="week">第19週</td>
+          <td class="bookcell">
+            <div class="booktitle">《黑貓的三角》</div>
+            <div class="author">森博嗣</div>
+          </td>
+          <td>
+            <span class="pill region">日本</span>
+            <span class="pill type">新本格</span>
+            <span class="pill era">較新</span>
+          </td>
+          <td>學知性對話如何帶動推理節奏。</td>
+          <td>人物說話是否有節奏差、對話中如何藏性格與關係、理性思考如何帶來可讀性。</td>
+          <td>寫一段 800 字雙人對話，一人理性、一人直覺，討論同一案件。</td>
+          <td>不是轟轟烈烈的推進，而是思考本身發光。</td>
+        </tr>
+
+        <tr>
+          <td class="week">第20週</td>
+          <td class="bookcell">
+            <div class="booktitle">《黑牢城》</div>
+            <div class="author">米澤穗信</div>
+          </td>
+          <td>
+            <span class="pill region">日本</span>
+            <span class="pill type">新本格</span>
+            <span class="pill era">較新</span>
+          </td>
+          <td>理解歷史背景如何與推理骨架互相嵌合。</td>
+          <td>歷史環境是否只是佈景、權力關係如何影響案件、章回式案件如何串聯。</td>
+          <td>設計一個『只能發生在特定時代』的案件，寫出 3 個時代限制條件。</td>
+          <td>它證明歷史感不是霧，而是齒輪。</td>
+        </tr>
+
+        <tr>
+          <td class="week">第21週</td>
+          <td class="bookcell">
+            <div class="booktitle">《點與線》</div>
+            <div class="author">松本清張</div>
+          </td>
+          <td>
+            <span class="pill region">日本</span>
+            <span class="pill type">社會派</span>
+            <span class="pill era">經典</span>
+          </td>
+          <td>理解社會派如何把制度、交通、時間表寫成兇器。</td>
+          <td>時間差如何成為關鍵、制度細節如何參與犯罪、真相如何依賴現實條件。</td>
+          <td>設計一個只有在某種制度或交通機制下才成立的案件。</td>
+          <td>社會派最有力的時候，現實本身就像幫凶。</td>
+        </tr>
+
+        <tr>
+          <td class="week">第22週</td>
+          <td class="bookcell">
+            <div class="booktitle">《砂之器》</div>
+            <div class="author">松本清張</div>
+          </td>
+          <td>
+            <span class="pill region">日本</span>
+            <span class="pill type">社會派</span>
+            <span class="pill era">經典</span>
+          </td>
+          <td>學動機如何從人生裂痕裡長出來，而不是臨時捏造。</td>
+          <td>動機是否反寫整個案件、真相最痛之處在哪裡、人物在真相前是否已經活起來。</td>
+          <td>寫一份 500 至 800 字兇手人物小傳，包含童年傷口、成年執念、不可示人的一面。</td>
+          <td>它教的不是手法，而是重量。</td>
+        </tr>
+
+        <tr>
+          <td class="week">第23週</td>
+          <td class="bookcell">
+            <div class="booktitle">《火車》</div>
+            <div class="author">宮部美幸</div>
+          </td>
+          <td>
+            <span class="pill region">日本</span>
+            <span class="pill type">社會派</span>
+            <span class="pill era">較新</span>
+          </td>
+          <td>理解現代生活壓力如何把一個人慢慢磨成另一個人。</td>
+          <td>身分、金錢、信用如何進入敘事、失蹤是否比死亡更可怕、日常崩壞如何轉為案件。</td>
+          <td>寫一份失蹤者檔案，包含姓名、年齡、職業、近三月異常與一個秘密。</td>
+          <td>可怕的不是刀，而是生活把人磨空。</td>
+        </tr>
+
+        <tr>
+          <td class="week">第24週</td>
+          <td class="bookcell">
+            <div class="booktitle">《檢方的罪人》</div>
+            <div class="author">雫井脩介</div>
+          </td>
+          <td>
+            <span class="pill region">日本</span>
+            <span class="pill type">社會派</span>
+            <span class="pill era">較新</span>
+          </td>
+          <td>學道德傾斜與制度壓力如何慢慢改寫角色。</td>
+          <td>角色如何自我合理化、權力位置如何改變判斷、制度是否放大人性裂縫。</td>
+          <td>寫一段 700 字獨白，主角正在說服自己做一件越界但『必要』的事。</td>
+          <td>它很適合練角色如何一步步偏斜，而不是突然變壞。</td>
+        </tr>
+
+        <tr>
+          <td class="week">第25週</td>
+          <td class="bookcell">
+            <div class="booktitle">《鐘塔殺人事件》</div>
+            <div class="author">青稞</div>
+          </td>
+          <td>
+            <span class="pill region">華文</span>
+            <span class="pill type">本格</span>
+            <span class="pill era">較新</span>
+          </td>
+          <td>感受華文本格如何搭建純謎面與舞台式解答快感。</td>
+          <td>謎面是否清楚、舞台是否有辨識度、解答是否有節奏上的爆點。</td>
+          <td>寫一個 300 字案件開場，要求舞台一出場就有記憶點。</td>
+          <td>它能補你看華文本格時對『骨架可不可口』的感覺。</td>
+        </tr>
+
+        <tr>
+          <td class="week">第26週</td>
+          <td class="bookcell">
+            <div class="booktitle">《黑曜館事件》</div>
+            <div class="author">時晨</div>
+          </td>
+          <td>
+            <span class="pill region">華文</span>
+            <span class="pill type">本格</span>
+            <span class="pill era">較新</span>
+          </td>
+          <td>學館系與華語敘事語感如何結合。</td>
+          <td>館的存在感是否夠強、華語文本如何處理本格節奏、氣氛與機關是否彼此幫忙。</td>
+          <td>設計一座你自己的『館』，列出外觀、內部禁區、傳聞與一個特殊規則。</td>
+          <td>它對你特別有用，因為你本來就偏愛怪奇空間。</td>
+        </tr>
+
+        <tr>
+          <td class="week">第27週</td>
+          <td class="bookcell">
+            <div class="booktitle">《元年春之祭》</div>
+            <div class="author">陸秋槎</div>
+          </td>
+          <td>
+            <span class="pill region">華文</span>
+            <span class="pill type">新本格</span>
+            <span class="pill era">較新</span>
+          </td>
+          <td>學形式感與古典氣質如何嫁接到當代華文推理。</td>
+          <td>文本形式如何影響閱讀、古典感從哪裡來、敘事秩序如何被精心安排。</td>
+          <td>用『檔案＋書信＋旁白』三種材料設計一個案件大綱。</td>
+          <td>這本有種雕刻感，適合學文本外形。</td>
+        </tr>
+
+        <tr>
+          <td class="week">第28週</td>
+          <td class="bookcell">
+            <div class="booktitle">《當且僅當雪是白的》</div>
+            <div class="author">陸秋槎</div>
+          </td>
+          <td>
+            <span class="pill region">華文</span>
+            <span class="pill type">新本格</span>
+            <span class="pill era">較新</span>
+          </td>
+          <td>理解觀念性推理與敘事遊戲的結合方式。</td>
+          <td>觀念如何轉成具體謎題、文本遊戲是否可讀、概念與情節是否失衡。</td>
+          <td>設計一個『看似抽象，實則可解』的案件核心概念，寫成 200 字企劃。</td>
+          <td>它讓你看到推理也可以有學院氣，但不能只剩學院氣。</td>
+        </tr>
+
+        <tr>
+          <td class="week">第29週</td>
+          <td class="bookcell">
+            <div class="booktitle">《13．67》</div>
+            <div class="author">陳浩基</div>
+          </td>
+          <td>
+            <span class="pill region">華文</span>
+            <span class="pill type">社會派</span>
+            <span class="pill era">較新</span>
+          </td>
+          <td>學單元連作如何最後拼成人物與時代的整體肖像。</td>
+          <td>每個單元能否獨立成立、單元之間有哪些回聲、人物弧線如何分散佈置。</td>
+          <td>設計一個 4 案式長篇架構，每案寫表層案件、深層主題、與主角過去的連結。</td>
+          <td>它像把一整座城市拆成幾塊再重新拼回去。</td>
+        </tr>
+
+        <tr>
+          <td class="week">第30週</td>
+          <td class="bookcell">
+            <div class="booktitle">《網內人》</div>
+            <div class="author">陳浩基</div>
+          </td>
+          <td>
+            <span class="pill region">華文</span>
+            <span class="pill type">社會派</span>
+            <span class="pill era">較新</span>
+          </td>
+          <td>掌握網路時代的犯罪、創傷與人物關係如何進入案件內核。</td>
+          <td>網路機制是否真正在推動情節、人物創傷如何被利用、當代性如何不流於口號。</td>
+          <td>設計一個與網路平台、社群或匿名機制相關的案件，列 3 條技術／社會條件。</td>
+          <td>很當代，也很適合你之後思考『現代推理』要怎麼寫得不假。</td>
+        </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    
+<section class="section" id="notes">
+  <h2>雙筆記模板</h2>
+  <p>這次把筆記模板拆成兩套。因為本格／新本格和社會派，看的根本不是同一種骨頭。前者更重謎面、線索、誤導與解答，後者更重人物壓力、社會背景、道德張力與真相餘震。</p>
+
+  <div class="summary-grid" style="margin-top:16px;">
+    <div class="box">
+      <h3>本格／新本格筆記模板</h3>
+      <div class="note-grid" style="grid-template-columns: repeat(3, minmax(0, 1fr));">
+        <div class="note-card">
+          <h4>謎面</h4>
+          <div>最吸引你的謎面是什麼？它靠空間、時間、身分，還是敘事成立？</div>
+        </div>
+        <div class="note-card">
+          <h4>線索</h4>
+          <div>最重要的 3 條線索是什麼？哪一條你第一次完全忽略？</div>
+        </div>
+        <div class="note-card">
+          <h4>誤導</h4>
+          <div>作者怎麼把你帶偏？是視角限制、資訊延遲，還是情感誤導？</div>
+        </div>
+        <div class="note-card">
+          <h4>解答</h4>
+          <div>真相揭開時最關鍵的一步是什麼？它是否公平，是否足夠漂亮？</div>
+        </div>
+        <div class="note-card">
+          <h4>人物</h4>
+          <div>這本裡誰最不像工具人？人物和詭計是互相服務，還是彼此分離？</div>
+        </div>
+        <div class="note-card">
+          <h4>可偷學之處</h4>
+          <div>如果只能偷一招回去自己寫，你會偷哪一招？是舞台、核心手法，還是資訊分配？</div>
+        </div>
+      </div>
+
+      <div class="table-shell" style="margin-top:16px;">
+        <table style="min-width: 720px;">
+          <thead>
+            <tr>
+              <th style="width:140px;">項目</th>
+              <th>要記什麼</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>謎面</td><td>最吸引你的謎面是什麼？它靠空間、時間、身分，還是敘事成立？</td></tr>
+            <tr><td>線索</td><td>最重要的 3 條線索是什麼？哪一條你第一次完全忽略？</td></tr>
+            <tr><td>誤導</td><td>作者怎麼把你帶偏？是視角限制、資訊延遲，還是情感誤導？</td></tr>
+            <tr><td>解答</td><td>真相揭開時最關鍵的一步是什麼？它是否公平，是否足夠漂亮？</td></tr>
+            <tr><td>人物</td><td>這本裡誰最不像工具人？人物和詭計是互相服務，還是彼此分離？</td></tr>
+            <tr><td>可偷學之處</td><td>如果只能偷一招回去自己寫，你會偷哪一招？</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="box">
+      <h3>社會派筆記模板</h3>
+      <div class="note-grid" style="grid-template-columns: repeat(2, minmax(0, 1fr));">
+        <div class="note-card">
+          <h4>案件表層</h4>
+          <div>表面上的案件是什麼？它一開始看起來像哪一類事件？作者有沒有故意把它包裝成別的東西？</div>
+        </div>
+        <div class="note-card">
+          <h4>社會背景</h4>
+          <div>這個案件依賴哪些具體的社會條件？如果換一個時代、地區、制度，這案子還成立嗎？</div>
+        </div>
+        <div class="note-card">
+          <h4>人物壓力</h4>
+          <div>主要人物各自被什麼壓著？這些壓力來自金錢、階級、身分、家庭、職場、制度，還是創傷？</div>
+        </div>
+        <div class="note-card">
+          <h4>深層動機</h4>
+          <div>動機表面上是什麼？更深一層其實是什麼？它是個人性的，還是帶有時代性／群體性？</div>
+        </div>
+        <div class="note-card">
+          <h4>真相效果</h4>
+          <div>真相揭開後，哪一部分被重新定義？被改寫的是案件、受害者、兇手，還是整個現實？</div>
+        </div>
+        <div class="note-card">
+          <h4>道德張力</h4>
+          <div>書裡有沒有明確的正邪？哪個角色的選擇最讓你搖擺？作者是在審判人物，還是在理解人物？</div>
+        </div>
+        <div class="note-card">
+          <h4>敘事策略</h4>
+          <div>作者怎麼控制你的情緒？是靠信息延遲、人物視角、環境壓迫，還是慢慢堆積的不安？</div>
+        </div>
+        <div class="note-card">
+          <h4>可偷學之處</h4>
+          <div>這本書最值得偷學的一招是什麼？是人物、節奏、議題進入方式，還是結尾的重量？</div>
+        </div>
+      </div>
+
+      <div class="table-shell" style="margin-top:16px;">
+        <table style="min-width: 720px;">
+          <thead>
+            <tr>
+              <th style="width:140px;">項目</th>
+              <th>要記什麼</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>案件表層</td><td>表面上的案件是什麼？一開始被包裝成什麼樣子？</td></tr>
+            <tr><td>社會背景</td><td>這案子依賴哪些制度、時代、階級或生活條件？</td></tr>
+            <tr><td>人物壓力</td><td>主要人物各自被什麼東西擠壓？</td></tr>
+            <tr><td>深層動機</td><td>表面動機和真正動機有什麼落差？</td></tr>
+            <tr><td>真相效果</td><td>真相揭開後，哪一部分被重新定義？</td></tr>
+            <tr><td>道德張力</td><td>哪個角色最難用簡單善惡判斷？</td></tr>
+            <tr><td>敘事策略</td><td>作者怎麼讓讀者慢慢感到壓迫、悲劇或餘震？</td></tr>
+            <tr><td>可偷學之處</td><td>這本最值得借回自己寫作的一招是什麼？</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="howto">
+
+      <section class="section" id="howto">
+      <h2>使用建議</h2>
+      <div class="summary-grid">
+        <div class="box">
+          <h3>三種用法</h3>
+          <ul>
+            <li><strong>最省力版：</strong>每週只完成閱讀 + 1 個練習。</li>
+            <li><strong>標準版：</strong>每週完成閱讀 + 練習 + 固定筆記模板。</li>
+            <li><strong>硬核版：</strong>每 5 週整理一次自己的推理企劃，到第 30 週時拼出長篇雛形。</li>
+          </ul>
+        </div>
+        <div class="box">
+          <h3>一條很重要的提醒</h3>
+          <ul>
+            <li>先想骨架，再想氣氛。</li>
+            <li>每個案件都要能濃縮成一句核心句。</li>
+            <li>動機不要只有「恨」，最好是某種被長年壓縮後的命運裂口。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer">
+        這份文件已做成適合螢幕閱讀，也盡量照顧列印。你之後若想把它再變成 Notion 版、可勾選追蹤版，或加上「已讀／未讀／筆記連結」欄位，也很容易再改。
+      </div>
+    </section>
+  </div>
+</body>
+</html>
